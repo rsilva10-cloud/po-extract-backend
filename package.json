@@ -1,0 +1,20 @@
+{
+  "name": "po-extract-backend",
+  "version": "1.0.0",
+  "description": "Uses the Claude API to extract structured fields from uploaded customer purchase orders (PDF/image) and match line items to your item catalog.",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "multer": "^2.0.1"
+  }
+}
